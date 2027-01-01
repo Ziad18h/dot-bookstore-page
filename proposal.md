@@ -1,6 +1,6 @@
 # Dot Bookstore: Website Overhaul Proposal
 
-Author: Ziad Albanna · Full-Stack cohort · 1 January 2027
+Author: Ziad Albanna · Group 2 · 1 January 2027
 
 ## 1. Today's site: what it has, and 3 problems from my audit
 
