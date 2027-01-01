@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dot Bookstore | Books for every shelf</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="logo">Dot Bookstore</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#catalogue">Catalogue</a>
+      <a href="#notify">Notify me</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img class="hero-image" src="images/hero.svg" width="480" height="240">
+    <div class="hero-text">
+      <h1>A small bookshop with a big shelf</h1>
+      <p>Hand-picked fiction, non-fiction and children's books, delivered across Egypt.</p>
+      <a class="button" href="#catalogue">Browse the catalogue</a>
+    </div>
+  </section>
+
+  <section id="catalogue" class="section">
+    <h2>Catalogue</h2>
+    <p>Our shelf this month. Prices in Egyptian pounds.</p>
+    <ul class="books">
+      <li class="book">
+        <div class="cover cover-one"><span>The Quiet Harbour</span></div>
+        <h3>The Quiet Harbour</h3>
+        <p class="price">EGP 320</p>
+      </li>
+      <li class="book">
+        <div class="cover cover-two"><span>Letters from Alexandria</span></div>
+        <h3>Letters from Alexandria</h3>
+        <p class="price">EGP 275</p>
+      </li>
+      <li class="book">
+        <div class="cover cover-three"><span>Small Machines</span></div>
+        <h3>Small Machines</h3>
+        <p class="price">EGP 410</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="notify" class="section">
+    <h2>Notify me when a book is back</h2>
+    <p>Leave your email and we will write to you the day it is on the shelf again.</p>
+    <form action="/submit" method="POST" class="notify-form">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      <button type="submit">Notify me</button>
+    </form>
+  </section>
+
+  <section id="about" class="section">
+    <h2>About us</h2>
+    <p>Dot Bookstore is a family bookshop in Cairo. We opened in 2016 with two shelves and a
+      reading corner, and we still choose every title on the shelf ourselves. If we do not have
+      a book, we will order it for you.</p>
+    <p>Visit us at 14 Nile Street, Cairo. Open Saturday to Thursday, 10am to 8pm.</p>
+  </section>
+
+  <footer class="site-footer">
+    <p>Dot Bookstore, 14 Nile Street, Cairo. Phone 02 2735 4410.</p>
+  </footer>
+</body>
+</html>
