@@ -25,7 +25,7 @@ Lighthouse 12.8.2, Mobile, run on <https://ziad18h.github.io/dot-bookstore-page/
 | Best Practices | 96 | Browser console: 404 on `https://ziad18h.github.io/favicon.ico` | Add a `favicon.ico` at the site root, or a `<link rel="icon">` in the head |
 | SEO | 82 | Document does not have a meta description | Add a one-sentence meta description naming the shop, the city and what it sells |
 
-![Lighthouse scores](images/lighthouse-before.png)
+![Lighthouse Mobile scores for the live page: Performance 100, Accessibility 91, Best Practices 96, SEO 82](images/lighthouse-before.png)
 
 Two smaller findings worth fixing in the same pass: GitHub Pages serves `styles.css` and the hero
 image with a 600-second cache, and the stylesheet blocks the first render.
