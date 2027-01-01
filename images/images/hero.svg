@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img">
+  <rect width="480" height="240" fill="#7a1f2b"/>
+  <rect x="40" y="40" width="90" height="160" rx="4" fill="#f2ebdd"/>
+  <rect x="145" y="56" width="90" height="144" rx="4" fill="#e8d9b5"/>
+  <rect x="250" y="30" width="90" height="170" rx="4" fill="#c9a227"/>
+  <text x="365" y="130" font-family="Georgia, serif" font-size="26" fill="#fffdf8">Dot</text>
+  <text x="365" y="158" font-family="Georgia, serif" font-size="16" fill="#fffdf8">Books</text>
+</svg>
