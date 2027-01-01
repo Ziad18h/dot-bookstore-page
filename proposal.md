@@ -8,7 +8,10 @@ Dot Bookstore's current site is a small set of hand-edited HTML pages: the book 
 by hand, it goes out of date, the pages are slow on a phone, and there is no way to order a book
 or to ask to be told when it is back on the shelf. Before writing this proposal I published a
 first version of the new homepage at <https://ziad18h.github.io/dot-bookstore-page/> and audited
-it with Lighthouse (Mobile) on 1 January 2027. Three problems came out of that audit. The hero
+it with Lighthouse (Mobile) on 1 January 2027. This is a separate run from the Lighthouse
+numbers the brief gives for the old site (Performance 38, Accessibility 72, Best Practices 75,
+SEO 80); those belong to today's hand-edited site and are the ones Part A answers below. Three
+problems came out of the audit of my page. The hero
 image has no `alt` attribute, so a screen-reader user hears nothing where the picture is. The
 document has no meta description, so a Google result for the shop shows whatever text Google
 picks. And the page asks for `/favicon.ico`, which does not exist, so every visit logs a 404 in
@@ -17,6 +20,8 @@ the console.
 ## 2. Lighthouse audit
 
 Lighthouse 12.8.2, Mobile, run on <https://ziad18h.github.io/dot-bookstore-page/> on 1 January 2027.
+These four scores are the new page's audit; they are not the old site's numbers quoted in the brief
+and answered in Part A.
 
 | Category | Score | Top finding | Fix |
 | --- | --- | --- | --- |
@@ -102,7 +107,8 @@ catalogue and the form.
 
 ### A2. The three most important problems in the old site's audit
 
-Performance 38 with LCP 7.8 s is the worst of them: a customer on a phone waits almost eight
+The brief's Lighthouse run on the old site gives Performance 38 with LCP 7.8 s, and that is the
+worst of the three: a customer on a phone waits almost eight
 seconds for the first screen, and most people leave before the 2.4 MB hero photo finishes loading.
 The fix is to resize and compress that photo to about 200 KB in WebP, serve it at the size it is
 shown, and lazy-load everything below the fold. Accessibility 72 hurts the customers who can least
